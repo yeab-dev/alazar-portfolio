@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alazar Wondwosen — AI Video Production Specialist</title>
+  <meta name="description" content="Turning ideas into cinematic, high-impact visuals with the power of AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#top" class="nav__logo" aria-label="Home">AW</a>
+    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav__links">
+      <a href="#top" class="is-active">Home</a>
+      <a href="#experience">Experience</a>
+      <a href="#showreel">Portfolio</a>
+      <a href="#numbers">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn--outline btn--sm nav__cta">Let's Work Together <span class="arrow">→</span></a>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__media" aria-hidden="true">
+        <div class="hero__arc"></div>
+      </div>
+      <div class="hero__content container">
+        <p class="eyebrow">Alazar <span class="accent">Wondwosen</span></p>
+        <h1 class="hero__title"><span class="fade">AI Video</span> Production Specialist</h1>
+        <p class="hero__lead">Turning ideas into cinematic, high-impact visuals with the power of AI.</p>
+        <div class="hero__actions">
+          <a href="#experience" class="btn btn--solid">View My Work <span class="tri">▶</span></a>
+          <a href="#numbers" class="btn btn--outline">About Me <span class="arrow">↓</span></a>
+        </div>
+      </div>
+      <p class="hero__tag">AI × Motion × Impact</p>
+    </section>
+
+    <!-- ============ TRUSTED BY ============ -->
+    <section class="brands" aria-label="Trusted by">
+      <p class="brands__label">Trusted by<br />leading brands</p>
+      <ul class="brands__list">
+        <li><b>RH</b> <small>Calisthenics</small></li>
+        <li><b>HiNOTE</b></li>
+        <li><b>CU29</b></li>
+        <li><b>Färsk</b> <small>Health</small></li>
+        <li><b>Zenovate</b> <small>Health</small></li>
+        <li><b>Alpenfaser</b></li>
+      </ul>
+    </section>
+
+    <!-- ============ FEATURED EXPERIENCE ============ -->
+    <section class="experience container" id="experience">
+      <div class="section-head">
+        <h2 class="eyebrow eyebrow--line">Featured Experience</h2>
+        <p class="section-head__aside">Real Brands. Real Impact.</p>
+      </div>
+
+      <!--
+        Each card: drop a poster (.jpg) and a short muted loop (.mp4) in assets/.
+        data-full = the full-length video (with sound) opened in the lightbox.
+      -->
+      <div class="grid">
+        <article class="card" data-full="assets/videos/rh.mp4">
+          <video class="card__video" muted loop playsinline preload="none" poster="assets/posters/rh.jpg">
+            <source src="assets/videos/rh.mp4" type="video/mp4" />
+          </video>
+          <div class="card__body">
+            <h3 class="card__brand"><span class="mark mark--red">RH</span> RH Calisthenics</h3>
+            <p class="card__role">Senior Video Editor · AI Production</p>
+            <p class="card__desc">AI-powered commercial videos for the leading calisthenics &amp; fitness app.</p>
+            <div class="card__stats">
+              <div><strong>500K+</strong><span>Google Play Downloads</span></div>
+              <div><strong>~100K</strong><span>Average Ad Reach</span></div>
+            </div>
+          </div>
+          <button class="card__play" aria-label="Play RH Calisthenics video"></button>
+        </article>
+
+        <article class="card" data-full="assets/videos/hinote.mp4">
+          <video class="card__video" muted loop playsinline preload="none" poster="assets/posters/hinote.jpg">
+            <source src="assets/videos/hinote.mp4" type="video/mp4" />
+          </video>
+          <div class="card__body">
+            <h3 class="card__brand card__brand--lg">HiNOTE</h3>
+            <p class="card__role">AI Video Producer · UGC &amp; AI</p>
+            <p class="card__desc">AI video production and UGC for the brand founded by Carrie Underwood.</p>
+            <a href="#" class="card__link">Explore Work <span class="arrow">→</span></a>
+          </div>
+          <button class="card__play" aria-label="Play HiNOTE video"></button>
+        </article>
+
+        <article class="card" data-full="assets/videos/cu29.mp4">
+          <video class="card__video" muted loop playsinline preload="none" poster="assets/posters/cu29.jpg">
+            <source src="assets/videos/cu29.mp4" type="video/mp4" />
+          </video>
+          <div class="card__body">
+            <h3 class="card__brand card__brand--xl card__brand--copper">CU29</h3>
+            <p class="card__role">Hair Serum · Beauty Campaigns</p>
+            <p class="card__desc">Premium AI video production for CU29's luxury hair serum.</p>
+            <a href="#" class="card__link">Explore Work <span class="arrow">→</span></a>
+          </div>
+          <button class="card__play" aria-label="Play CU29 video"></button>
+        </article>
+
+        <article class="card" data-full="assets/videos/farsk.mp4">
+          <video class="card__video" muted loop playsinline preload="none" poster="assets/posters/farsk.jpg">
+            <source src="assets/videos/farsk.mp4" type="video/mp4" />
+          </video>
+          <div class="card__body">
+            <h3 class="card__brand card__brand--lg">Färsk Health</h3>
+            <p class="card__role">AI Video Production</p>
+            <p class="card__desc">Wellness &amp; pharmaceutical video campaigns for Färsk Health.</p>
+            <a href="#" class="card__link">Explore Work <span class="arrow">→</span></a>
+          </div>
+          <button class="card__play" aria-label="Play Färsk Health video"></button>
+        </article>
+
+        <article class="card" data-full="assets/videos/zenovate.mp4">
+          <video class="card__video" muted loop playsinline preload="none" poster="assets/posters/zenovate.jpg">
+            <source src="assets/videos/zenovate.mp4" type="video/mp4" />
+          </video>
+          <div class="card__body">
+            <h3 class="card__brand card__brand--lg">Zenovate Health</h3>
+            <p class="card__role">AI Video Production</p>
+            <p class="card__desc">Commercial creatives for Zenovate Health.</p>
+            <a href="#" class="card__link">Explore Work <span class="arrow">→</span></a>
+          </div>
+          <button class="card__play" aria-label="Play Zenovate Health video"></button>
+        </article>
+
+        <article class="card" data-full="assets/videos/alpenfaser.mp4">
+          <video class="card__video" muted loop playsinline preload="none" poster="assets/posters/alpenfaser.jpg">
+            <source src="assets/videos/alpenfaser.mp4" type="video/mp4" />
+          </video>
+          <div class="card__body">
+            <h3 class="card__brand card__brand--lg">Alpenfaser</h3>
+            <p class="card__role">UGC Video Production</p>
+            <p class="card__desc">Lifestyle and product ads for Alpenfaser's premium blankets.</p>
+            <a href="#" class="card__link">Explore Work <span class="arrow">→</span></a>
+          </div>
+          <button class="card__play" aria-label="Play Alpenfaser video"></button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SHOWREEL ============ -->
+    <section class="showreel container" id="showreel">
+      <div class="showreel__text">
+        <p class="eyebrow eyebrow--sm">Showreel</p>
+        <h2 class="showreel__title">A Showcase of My Work.</h2>
+        <p class="showreel__lead">A collection of my best work across AI, commercial, and UGC production.</p>
+        <button class="btn btn--outline js-open-showreel" data-full="assets/videos/showreel.mp4">Watch Full Showreel <span class="arrow">→</span></button>
+      </div>
+      <div class="showreel__player card card--wide" data-full="assets/videos/showreel.mp4">
+        <video class="card__video" muted loop playsinline preload="none" poster="assets/posters/showreel.jpg">
+          <source src="assets/videos/showreel.mp4" type="video/mp4" />
+        </video>
+        <span class="showreel__time">1:32</span>
+        <button class="card__play" aria-label="Play showreel"></button>
+      </div>
+    </section>
+
+    <!-- ============ NUMBERS + SKILLS ============ -->
+    <section class="stats" id="numbers">
+      <div class="stats__numbers">
+        <p class="eyebrow eyebrow--sm">By the numbers</p>
+        <ul>
+          <li><strong>6+</strong><span>Major Brands</span></li>
+          <li><strong>500K+</strong><span>Downloads</span></li>
+          <li><strong>100K+</strong><span>Ad Reach</span></li>
+        </ul>
+      </div>
+      <div class="stats__skills">
+        <p class="eyebrow eyebrow--sm">My skills</p>
+        <ul class="skills">
+          <li class="skill skill--ae" title="After Effects">Ae</li>
+          <li class="skill skill--pr" title="Premiere Pro">Pr</li>
+          <li class="skill skill--ps" title="Photoshop">Ps</li>
+          <li class="skill skill--ai" title="Illustrator">Ai</li>
+          <li class="skill skill--bl" title="Blender">Bl</li>
+          <li class="skill skill--cc" title="CapCut">Cc</li>
+        </ul>
+        <p class="skills__caption">AI Video · Motion Design · Video Editing · Graphic Design</p>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" id="contact">
+      <div class="cta__inner">
+        <div>
+          <h2 class="cta__title">Let's Create Something Extraordinary.</h2>
+          <p class="cta__lead">Available for freelance and full-time opportunities.</p>
+        </div>
+        <a href="mailto:hello@example.com" class="btn btn--solid">Get In Touch <span class="arrow">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Alazar Wondwosen. All rights reserved.</p>
+    <ul class="footer__social">
+      <li><a href="#" aria-label="YouTube">YT</a></li>
+      <li><a href="#" aria-label="Instagram">IG</a></li>
+      <li><a href="#" aria-label="LinkedIn">in</a></li>
+      <li><a href="#" aria-label="X">X</a></li>
+      <li><a href="mailto:hello@example.com" aria-label="Email">@</a></li>
+    </ul>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <dialog class="lightbox" aria-label="Video player">
+    <button class="lightbox__close" aria-label="Close">×</button>
+    <video class="lightbox__video" controls playsinline></video>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
