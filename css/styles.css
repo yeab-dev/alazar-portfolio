@@ -444,3 +444,23 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   box-shadow: 0 20px 60px -30px rgba(108, 133, 214, 0.85);
 }
 .card--hinote .card__link:hover { color: #f2d94e; }
+
+/* CU29: white wordmark, warm copper accent from the serum bottle */
+.card__logo--cu29 { height: 30px; }
+.card--cu29:hover, .card--cu29.is-playing { border-color: rgba(201, 138, 94, 0.6); box-shadow: 0 20px 60px -30px rgba(201, 138, 94, 0.85); }
+.card--cu29 .card__video { object-position: center 55%; }
+
+/* Färsk Health: spaced wordmark, cool icy accent */
+.card__logo--farsk { height: 22px; }
+.card__brand-sub { font-family: var(--font-body); font-size: 15px; font-weight: 500; color: var(--muted); align-self: flex-end; }
+.card--farsk:hover, .card--farsk.is-playing { border-color: rgba(176, 204, 232, 0.55); box-shadow: 0 20px 60px -30px rgba(176, 204, 232, 0.75); }
+.card--farsk .card__video { object-position: center 40%; }
+
+/* Zenovate Health: text wordmark as on their site, festive red accent from the ad */
+.zen-mark { font-family: var(--font-display); font-weight: 600; letter-spacing: 0.04em; color: #e7e4df; font-size: 22px; }
+.zen-mark--lg { font-size: 26px; }
+.card--zenovate:hover, .card--zenovate.is-playing { border-color: rgba(214, 64, 64, 0.55); box-shadow: 0 20px 60px -30px rgba(214, 64, 64, 0.8); }
+.card--zenovate .card__video { object-position: center 45%; }
+
+/* six logos: let the strip wrap gracefully */
+.brands__list { flex-wrap: wrap; row-gap: 14px; }
