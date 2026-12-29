@@ -160,13 +160,15 @@ revealTargets.forEach((el, i) => {
 
 /* ============================================================
    Count the stats up when they scroll into view
+   Always runs: counting a number is not the kind of motion that
+   reduced-motion settings guard against, and it is the point here.
    ============================================================ */
+const statsList = document.querySelector(".stats__numbers ul");
 const counters = document.querySelectorAll("[data-count]");
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const countUp = (el) => {
   const target = Number(el.dataset.count);
   const suffix = el.dataset.suffix || "";
-  const duration = 1600;
+  const duration = 2200;
   const start = performance.now();
   const tick = (now) => {
     const t = Math.min((now - start) / duration, 1);
@@ -176,17 +178,16 @@ const countUp = (el) => {
   };
   requestAnimationFrame(tick);
 };
-if (!reduceMotion) {
+if (statsList && counters.length) {
   counters.forEach((el) => (el.textContent = "0" + (el.dataset.suffix || "")));
+  // all three count together, once the row is properly on screen
   const counterObserver = new IntersectionObserver(
     (entries) => {
-      entries.forEach((e) => {
-        if (!e.isIntersecting) return;
-        countUp(e.target);
-        counterObserver.unobserve(e.target);
-      });
+      if (!entries.some((e) => e.isIntersecting)) return;
+      counters.forEach(countUp);
+      counterObserver.disconnect();
     },
-    { threshold: 0.6 }
+    { threshold: 0.5 }
   );
-  counters.forEach((el) => counterObserver.observe(el));
+  counterObserver.observe(statsList);
 }
