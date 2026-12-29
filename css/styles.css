@@ -435,3 +435,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* Lightbox fits any aspect ratio (square, vertical) inside the screen */
 .lightbox { width: auto; max-width: 92vw; }
 .lightbox__video { width: auto; max-width: min(1100px, 92vw); max-height: 86vh; margin: 0 auto; }
+
+/* HiNote: indigo #455EAB wordmark (recoloured off-white), yellow + indigo accent */
+.card__logo--hinote { height: 26px; }
+.brands__logo--sm { height: 22px; }
+.card--hinote:hover, .card--hinote.is-playing {
+  border-color: rgba(108, 133, 214, 0.6);
+  box-shadow: 0 20px 60px -30px rgba(108, 133, 214, 0.85);
+}
+.card--hinote .card__link:hover { color: #f2d94e; }
