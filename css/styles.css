@@ -573,3 +573,28 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   from { box-shadow: 0 0 30px -8px var(--amber-glow), 0 0 60px -24px var(--amber-glow) inset; }
   to   { box-shadow: 0 0 60px -4px var(--amber-glow), 0 0 90px -16px var(--amber-glow) inset; }
 }
+
+/* ============ HERO: Alazar on a clean backdrop ============
+   The café photo is gone; only the cut-out remains, standing in a warm
+   glow inside the ring, with a faint outer ring for depth. */
+.hero__portrait {
+  background:
+    radial-gradient(circle at 70.4% 38%, rgba(233,163,71,.20) 0, rgba(233,163,71,.08) 16%, rgba(233,163,71,0) 30%),
+    radial-gradient(ellipse 60% 80% at 70% 55%, #16110b 0, rgba(7,7,10,0) 70%);
+}
+.hero__portrait::before {
+  content: ""; position: absolute; z-index: 0;
+  width: 54%; aspect-ratio: 1; left: 70.4%; top: 38%; translate: -50% -50%;
+  border-radius: 50%;
+  border: 1px solid rgba(233,163,71,.14);
+}
+.hero__portrait::after {
+  /* fine film grain so the flat backdrop doesn't band */
+  content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: .05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+/* warm rim light so his dark sweater separates from the backdrop */
+.hero__person {
+  background-image: url("../assets/hero-person.webp?v=2");
+  filter: drop-shadow(0 0 1px rgba(255,226,180,.35)) drop-shadow(0 0 22px rgba(233,163,71,.28));
+}
