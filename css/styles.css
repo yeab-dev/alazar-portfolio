@@ -598,3 +598,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   background-image: url("../assets/hero-person.webp?v=2");
   filter: drop-shadow(0 0 1px rgba(255,226,180,.35)) drop-shadow(0 0 22px rgba(233,163,71,.28));
 }
+/* the retouched cut-out carries its own warm rim light, so no CSS glow */
+.hero__person {
+  background-image: url("../assets/hero-person.webp?v=3");
+  filter: none;
+}
