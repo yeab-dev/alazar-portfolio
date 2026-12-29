@@ -362,3 +362,54 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ============ BRAND LOGOS ============ */
+.card__logo { height: 30px; width: auto; display: block; }
+.brands__logo { height: 28px; width: auto; display: inline-block; vertical-align: middle; }
+
+/* Per-brand hover accent: OpenIntake copper (#B5683C) */
+.card--openintake:hover, .card--openintake.is-playing {
+  border-color: rgba(181, 104, 60, 0.55);
+  box-shadow: 0 20px 60px -30px rgba(181, 104, 60, 0.75);
+}
+.card--openintake .card__link:hover { color: #d08a5f; }
+/* keep the burnt-in captions (lower third of the frame) inside the crop */
+.card--openintake .card__video { object-position: center 62%; }
+
+/* ============ HERO PORTRAIT ============
+   hero.jpg is a 1600x900 canvas: dark on the left, the portrait on the right
+   with his head centred at about (69.6%, 23%). The portrait box keeps that
+   16:9 ratio at the hero's full height and is anchored right, so the arc can
+   be placed around his head in percentages at any screen size. */
+.hero__media {
+  background: var(--bg);
+}
+.hero__media::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, var(--bg) 22%, rgba(7,7,10,.55) 40%, rgba(7,7,10,0) 58%);
+}
+.hero__portrait {
+  position: absolute; top: 0; right: 0;
+  height: 100%; aspect-ratio: 16 / 9;
+  background: url("../assets/hero.jpg") center / cover no-repeat;
+}
+.hero__arc {
+  width: 24%; aspect-ratio: 1;
+  left: 69.6%; top: 24.5%; right: auto;
+  translate: -50% -50%;
+  border-width: 2px;
+  rotate: -40deg;
+  animation: arc-glow 7s ease-in-out infinite alternate;
+}
+@keyframes arc-glow { to { rotate: -25deg; } }
+.hero__tag { top: auto; bottom: 64px; }
+
+@media (max-width: 760px) {
+  .hero__media { opacity: 1; }
+  /* centre his face on narrow screens; the headline sits below it */
+  .hero__portrait { right: auto; left: 50%; translate: -69.6% 0; height: 62%; }
+  .hero__media::after {
+    background: linear-gradient(0deg, var(--bg) 38%, rgba(7,7,10,.6) 55%, rgba(7,7,10,0) 72%);
+  }
+  .hero { align-items: flex-end; }
+}
