@@ -466,8 +466,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .stats__numbers strong { font-variant-numeric: tabular-nums; }
 .stats__numbers small { display: block; font-size: 11px; color: var(--muted); margin-top: 2px; }
 
-/* Flow (Google's AI filmmaking tool) replaces Blender */
-.skill--fl { color: #fff; background: linear-gradient(135deg, #4285f4, #9b72cb 55%, #d96570); border-color: transparent; }
+/* Google Flow (AI filmmaking tool) replaces Blender: its official icon */
+.skill--fl { background: #000; border-color: #444; overflow: hidden; }
+.skill--fl img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
 /* ============ BUTTON & LINK FEEDBACK ============
    Every clickable thing answers to hover, press and keyboard focus.
