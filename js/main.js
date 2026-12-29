@@ -137,7 +137,7 @@ sections.forEach((s) => spy.observe(s));
    Reveal on scroll
    ============================================================ */
 const revealTargets = document.querySelectorAll(
-  ".section-head, .card, .showreel__text, .stats > div, .cta__inner"
+  ".section-head, .card, .showreel__text, .about__head, .about__body, .stats > div, .cta__inner"
 );
 const revealer = new IntersectionObserver(
   (entries) => {

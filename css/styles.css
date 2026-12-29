@@ -514,3 +514,26 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (min-width: 761px) {
   .card--span { grid-column: 1 / -1; }
 }
+
+/* ============ ABOUT ============ */
+.about {
+  display: grid; grid-template-columns: 1fr 1.6fr; gap: 56px;
+  padding-block: 64px 56px;
+  border-top: 1px solid var(--line);
+}
+.about__head { position: sticky; top: 96px; align-self: start; }
+.about__title { font-size: clamp(28px, 3.2vw, 44px); font-weight: 600; line-height: 1.12; letter-spacing: -0.01em; }
+.about__title em { font-style: normal; color: var(--amber); white-space: nowrap; }
+.about__body { max-width: 680px; }
+.about__body p { color: #cfccc7; font-size: 15.5px; line-height: 1.75; }
+.about__body p + p { margin-top: 16px; }
+.about__quote {
+  margin-top: 30px; padding: 6px 0 6px 22px;
+  border-left: 2px solid var(--amber);
+  font-family: var(--font-display); font-size: clamp(18px, 1.7vw, 22px); font-weight: 500; line-height: 1.45;
+  color: var(--text);
+}
+@media (max-width: 760px) {
+  .about { grid-template-columns: 1fr; gap: 22px; padding-block: 44px 36px; }
+  .about__head { position: static; }
+}
