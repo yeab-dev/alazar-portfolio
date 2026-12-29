@@ -413,3 +413,25 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   }
   .hero { align-items: flex-end; }
 }
+
+/* RH Calisthenics (Reverse Health): raspberry #B82E5F badge, recreated in CSS */
+.rh-mark {
+  display: inline-grid; place-items: center;
+  width: 34px; height: 34px; border-radius: 7px;
+  background: #B82E5F; color: #fff;
+  font: 800 14px/1 var(--font-display); letter-spacing: -0.02em;
+  flex: none;
+}
+.brands__rh { display: flex; align-items: center; justify-content: center; gap: 10px; }
+.brands__rh .rh-mark { width: 28px; height: 28px; font-size: 12px; border-radius: 6px; }
+.card--rh:hover, .card--rh.is-playing {
+  border-color: rgba(184, 46, 95, 0.6);
+  box-shadow: 0 20px 60px -30px rgba(184, 46, 95, 0.8);
+}
+.card--rh .card__link:hover { color: #e0628f; }
+/* vertical 9:16 video: keep the character's face in the wide crop */
+.card--rh .card__video { object-position: center 24%; }
+
+/* Lightbox fits any aspect ratio (square, vertical) inside the screen */
+.lightbox { width: auto; max-width: 92vw; }
+.lightbox__video { width: auto; max-width: min(1100px, 92vw); max-height: 86vh; margin: 0 auto; }
