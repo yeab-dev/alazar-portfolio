@@ -157,3 +157,36 @@ revealTargets.forEach((el, i) => {
   el.style.transitionDelay = `${(i % 2) * 80}ms`;
   revealer.observe(el);
 });
+
+/* ============================================================
+   Count the stats up when they scroll into view
+   ============================================================ */
+const counters = document.querySelectorAll("[data-count]");
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const countUp = (el) => {
+  const target = Number(el.dataset.count);
+  const suffix = el.dataset.suffix || "";
+  const duration = 1600;
+  const start = performance.now();
+  const tick = (now) => {
+    const t = Math.min((now - start) / duration, 1);
+    const eased = 1 - Math.pow(1 - t, 3); // ease-out cubic
+    el.textContent = Math.round(target * eased) + suffix;
+    if (t < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+};
+if (!reduceMotion) {
+  counters.forEach((el) => (el.textContent = "0" + (el.dataset.suffix || "")));
+  const counterObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        countUp(e.target);
+        counterObserver.unobserve(e.target);
+      });
+    },
+    { threshold: 0.6 }
+  );
+  counters.forEach((el) => counterObserver.observe(el));
+}

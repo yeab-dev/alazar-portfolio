@@ -53,12 +53,13 @@
     <section class="brands" aria-label="Trusted by">
       <p class="brands__label">Trusted by<br />leading brands</p>
       <ul class="brands__list">
-        <li><img class="brands__logo" src="assets/logos/openintake.png" alt="OpenIntake" width="186" height="40" /></li>
         <li class="brands__rh"><span class="rh-mark" aria-hidden="true">RH</span> Calisthenics</li>
         <li><img class="brands__logo brands__logo--sm" src="assets/logos/hinote.svg" alt="HiNote" width="102" height="24" /></li>
         <li><img class="brands__logo brands__logo--sm" src="assets/logos/cu29.png" alt="CU29" width="592" height="176" /></li>
         <li><img class="brands__logo brands__logo--sm" src="assets/logos/farsk.svg" alt="Färsk" width="201" height="46" /></li>
         <li><span class="zen-mark">Zenovate</span></li>
+        <li><img class="brands__logo brands__logo--alp" src="assets/logos/alpenfaser.png" alt="Alpenfaser" width="493" height="242" /></li>
+        <li><img class="brands__logo" src="assets/logos/openintake.png" alt="OpenIntake" width="186" height="40" /></li>
       </ul>
     </section>
 
@@ -75,19 +76,6 @@
         the full video with sound opened by the play button.
       -->
       <div class="grid">
-        <article class="card card--openintake" data-full="assets/videos/openintake-full.mp4">
-          <video class="card__video" muted loop playsinline preload="none" poster="assets/posters/openintake.jpg">
-            <source src="assets/videos/openintake.mp4" type="video/mp4" />
-          </video>
-          <div class="card__body">
-            <h3 class="card__brand"><img class="card__logo" src="assets/logos/openintake.png" alt="OpenIntake" width="186" height="40" /></h3>
-            <p class="card__role">Video Editing · Motion Graphics</p>
-            <p class="card__desc">Founder-led social video for OpenIntake, the Y Combinator-backed AI intake platform for law firms.</p>
-            <a href="https://openintake.ai/" class="card__link" target="_blank" rel="noopener">Explore Work <span class="arrow">→</span></a>
-          </div>
-          <button class="card__play" aria-label="Play OpenIntake video"></button>
-        </article>
-
         <article class="card card--rh" data-full="assets/videos/rh-full.mp4">
           <video class="card__video" muted loop playsinline preload="none" poster="assets/posters/rh.jpg">
             <source src="assets/videos/rh.mp4" type="video/mp4" />
@@ -152,6 +140,32 @@
           </div>
           <button class="card__play" aria-label="Play Zenovate Health video"></button>
         </article>
+
+        <article class="card card--alpenfaser" data-full="assets/videos/alpenfaser-full.mp4">
+          <video class="card__video" muted loop playsinline preload="none" poster="assets/posters/alpenfaser.jpg">
+            <source src="assets/videos/alpenfaser.mp4" type="video/mp4" />
+          </video>
+          <div class="card__body">
+            <h3 class="card__brand"><img class="card__logo card__logo--alpenfaser" src="assets/logos/alpenfaser.png" alt="Alpenfaser" width="493" height="242" /></h3>
+            <p class="card__role">Video Editor · UGC Ads</p>
+            <p class="card__desc">German UGC ad for Alpenfaser's soft cotton muslin blanket.</p>
+            <a href="https://www.alpenfaser.de/products/sanfte-mulldecke-aus-baumwolle" class="card__link" target="_blank" rel="noopener">Explore Work <span class="arrow">→</span></a>
+          </div>
+          <button class="card__play" aria-label="Play Alpenfaser video"></button>
+        </article>
+
+        <article class="card card--openintake card--span" data-full="assets/videos/openintake-full.mp4">
+          <video class="card__video" muted loop playsinline preload="none" poster="assets/posters/openintake.jpg">
+            <source src="assets/videos/openintake.mp4" type="video/mp4" />
+          </video>
+          <div class="card__body">
+            <h3 class="card__brand"><img class="card__logo" src="assets/logos/openintake.png" alt="OpenIntake" width="186" height="40" /></h3>
+            <p class="card__role">Video Editing · Motion Graphics</p>
+            <p class="card__desc">Founder-led social video for OpenIntake, the Y Combinator-backed AI intake platform for law firms.</p>
+            <a href="https://openintake.ai/" class="card__link" target="_blank" rel="noopener">Explore Work <span class="arrow">→</span></a>
+          </div>
+          <button class="card__play" aria-label="Play OpenIntake video"></button>
+        </article>
       </div>
     </section>
 
@@ -177,9 +191,9 @@
       <div class="stats__numbers">
         <p class="eyebrow eyebrow--sm">By the numbers</p>
         <ul>
-          <li><strong>6+</strong><span>Major Brands</span></li>
-          <li><strong>500K+</strong><span>Downloads</span></li>
-          <li><strong>100K+</strong><span>Ad Reach</span></li>
+          <li><strong data-count="7" data-suffix="">7</strong><span>Major Brands</span></li>
+          <li><strong data-count="500" data-suffix="K+">500K+</strong><span>Play Store Downloads<small>RH Calisthenics</small></span></li>
+          <li><strong data-count="100" data-suffix="K">100K</strong><span>Average Ad Reach</span></li>
         </ul>
       </div>
       <div class="stats__skills">
@@ -189,7 +203,7 @@
           <li class="skill skill--pr" title="Premiere Pro">Pr</li>
           <li class="skill skill--ps" title="Photoshop">Ps</li>
           <li class="skill skill--ai" title="Illustrator">Ai</li>
-          <li class="skill skill--bl" title="Blender">Bl</li>
+          <li class="skill skill--fl" title="Flow">Fl</li>
           <li class="skill skill--cc" title="CapCut">Cc</li>
         </ul>
         <p class="skills__caption">AI Video · Motion Design · Video Editing · Graphic Design</p>
@@ -210,13 +224,6 @@
 
   <footer class="footer">
     <p>© 2026 Alazar Wondwosen. All rights reserved.</p>
-    <ul class="footer__social">
-      <li><a href="#" aria-label="YouTube">YT</a></li>
-      <li><a href="#" aria-label="Instagram">IG</a></li>
-      <li><a href="#" aria-label="LinkedIn">in</a></li>
-      <li><a href="#" aria-label="X">X</a></li>
-      <li><a href="mailto:hello@example.com" aria-label="Email">@</a></li>
-    </ul>
   </footer>
 
   <!-- ============ LIGHTBOX ============ -->

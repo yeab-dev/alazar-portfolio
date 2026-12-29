@@ -292,9 +292,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   border-top: 1px solid var(--line);
   font-size: 12px; color: var(--muted);
 }
-.footer__social { display: flex; gap: 22px; }
-.footer__social a { font-weight: 600; color: #d8d5d0; transition: color .2s; }
-.footer__social a:hover { color: var(--amber); }
 
 /* ============ LIGHTBOX ============ */
 .lightbox {
@@ -464,3 +461,55 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* six logos: let the strip wrap gracefully */
 .brands__list { flex-wrap: wrap; row-gap: 14px; }
+
+/* ============ STATS: sub-label + steady width while counting ============ */
+.stats__numbers strong { font-variant-numeric: tabular-nums; }
+.stats__numbers small { display: block; font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+/* Flow (Google's AI filmmaking tool) replaces Blender */
+.skill--fl { color: #fff; background: linear-gradient(135deg, #4285f4, #9b72cb 55%, #d96570); border-color: transparent; }
+
+/* ============ BUTTON & LINK FEEDBACK ============
+   Every clickable thing answers to hover, press and keyboard focus.
+   Touch screens have no hover, so they get the pressed state instead. */
+.btn { transition: background .3s var(--ease), color .3s var(--ease), border-color .3s var(--ease), transform .25s var(--ease), box-shadow .3s var(--ease); }
+.btn--solid:hover { box-shadow: 0 10px 30px -10px var(--amber-glow); transform: translateY(-2px); }
+.btn--outline:hover { background: rgba(233,163,71,.08); transform: translateY(-2px); box-shadow: 0 10px 30px -14px var(--amber-glow); }
+.btn:active { transform: translateY(0) scale(.96); transition-duration: .08s; }
+.btn--solid:active { background: #d48f35; }
+.btn--outline:active { background: rgba(233,163,71,.18); border-color: var(--amber); color: var(--amber); }
+
+.nav__links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 1px; background: var(--amber); transform: scaleX(0); transform-origin: left; transition: transform .3s var(--ease); }
+.nav__links a:hover::after { transform: scaleX(1); }
+.nav__links a.is-active::after { background: var(--text); transform: scaleX(1); }
+.nav__links a:hover { color: var(--amber); }
+.nav__links a:active { color: var(--amber); opacity: .75; }
+.nav__logo { transition: color .2s, opacity .2s; }
+.nav__logo:hover { color: var(--amber); }
+
+.card__link { transition: color .2s; }
+.card__link:active { opacity: .7; }
+.card__play:active { scale: .92; }
+.skill { cursor: default; transition: transform .25s var(--ease), box-shadow .25s var(--ease); }
+.skill:hover { box-shadow: 0 10px 24px -12px rgba(255,255,255,.35); }
+
+:where(a, button):focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 999px; }
+.nav__links a:focus-visible { border-radius: 2px; }
+
+/* touch: no hover, so lift on press instead of sticking in the hover state */
+@media (hover: none) {
+  .btn:hover, .btn--solid:hover, .btn--outline:hover { transform: none; box-shadow: none; }
+  .btn--solid:active { background: var(--amber); box-shadow: 0 8px 24px -10px var(--amber-glow); }
+}
+
+/* Alpenfaser: stacked mountain wordmark, soft sage accent from the blanket */
+.brands__logo--alp { height: 40px; }
+.card__logo--alpenfaser { height: 48px; }
+.card--alpenfaser:hover, .card--alpenfaser.is-playing { border-color: rgba(143, 178, 158, 0.6); box-shadow: 0 20px 60px -30px rgba(143, 178, 158, 0.8); }
+.card--alpenfaser .card__video { object-position: center 40%; }
+.card--alpenfaser .card__link:hover { color: #a9cbb7; }
+
+/* seven cards: the last one runs the full width of the grid */
+@media (min-width: 761px) {
+  .card--span { grid-column: 1 / -1; }
+}
