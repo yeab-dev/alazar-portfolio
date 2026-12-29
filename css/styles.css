@@ -557,3 +557,19 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   pointer-events: none;
 }
 .hero__tag { z-index: 3; }
+
+/* Full ring behind Alazar: an even circle centred on his head and chest,
+   so his shoulders, arms and torso visibly cover its lower half. */
+.hero__arc {
+  width: 40%;
+  left: 70.4%; top: 38%;
+  border: 2.5px solid rgba(233,163,71,.95);
+  box-shadow: 0 0 40px -6px var(--amber-glow), 0 0 70px -20px var(--amber-glow) inset;
+  filter: none;
+  rotate: 0deg;
+  animation: ring-pulse 4s ease-in-out infinite alternate;
+}
+@keyframes ring-pulse {
+  from { box-shadow: 0 0 30px -8px var(--amber-glow), 0 0 60px -24px var(--amber-glow) inset; }
+  to   { box-shadow: 0 0 60px -4px var(--amber-glow), 0 0 90px -16px var(--amber-glow) inset; }
+}
